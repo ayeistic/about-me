@@ -239,6 +239,15 @@ nav { display: flex; flex-direction: column; gap: 10px; }
 .bar.main .mono { color: var(--card); border-color: var(--card); }
 .bar.main .sub { color: #5a2037; }
 
+.youtube-only {
+  cursor: default;
+}
+.youtube-only .art-panel {
+  width: 100%;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
 .mono {
   flex: none;
   z-index: 2;
